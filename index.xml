@@ -6,6 +6,12 @@
       <description>Last 10 notes on Quartz 5</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>workout</title>
+    <link>https://amqndin.github.io/workout/</link>
+    <guid>https://amqndin.github.io/workout/</guid>
+    <description><![CDATA[ workout essential knowledge for home workout / no equipment workout. all notes must be read in the following order. ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:00:58 GMT</pubDate>
+  </item><item>
     <title>exercise science</title>
     <link>https://amqndin.github.io/workout/exercise-science</link>
     <guid>https://amqndin.github.io/workout/exercise-science</guid>
@@ -58,12 +64,6 @@
     <link>https://amqndin.github.io/workout/volume-and-intensity</link>
     <guid>https://amqndin.github.io/workout/volume-and-intensity</guid>
     <description><![CDATA[ to maximize the hypertrophy stimulus you dont just do a movement with heavy load and high effort. ]]></description>
-    <pubDate>Thu, 31 Dec 2026 17:46:50 GMT</pubDate>
-  </item><item>
-    <title>workout home</title>
-    <link>https://amqndin.github.io/workout/workout-home</link>
-    <guid>https://amqndin.github.io/workout/workout-home</guid>
-    <description><![CDATA[ workout essential knowledge for home workout / no equipment workout. all notes must be read in the following order. ]]></description>
     <pubDate>Thu, 31 Dec 2026 17:46:50 GMT</pubDate>
   </item>
     </channel>
