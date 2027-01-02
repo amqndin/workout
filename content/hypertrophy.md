@@ -1,6 +1,6 @@
 hypertrophy means muscle growth. muscle fibers get bigger, because add new contractile protein like myofilaments and sarcomeres. important clarification, because the overall muscle tissue can also grow from swelling caused by muscle damage or other reasons. especially when measured early or after damaging workouts. this is why many studies may show misleading results due to reading tissue swelling as actual hypertrophy.
 
-so if you want a more reliable metric in a study, you should look at the relation of strength gains and hypertrophy gains. if there is significantly more "hypertrophy" compared to strength gains, that "hypertrophy" is likely swelling. if measured hypertrophy is much bigger than strength gains, suspect hypertrophy. if strength gain is matched or exceeds hypertrophy swelling is unlikely. one exception, training with high amount of repetitions can cause comparable hypertrophy with less strength gains.
+so if you want a more reliable metric in a study, you should look at the relation of strength gains and hypertrophy gains. if there is significantly more "hypertrophy" compared to strength gains, that "hypertrophy" is likely swelling. if strength gain is matched or exceeds hypertrophy swelling is unlikely. then its likely actual hypertrophy from increased contractile tissue. one exception, training with high amount of repetitions can cause comparable hypertrophy with less strength gains.
 
 # common misconception
 
