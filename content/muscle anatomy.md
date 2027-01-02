@@ -17,69 +17,69 @@ now the more technical definition of the shoulder and the elbow used in these do
 ## pushing
 
 - chest
-	- [[bodyweight exercises#push up|push up]], [[bodyweight exercises#dip|dip]]
+	- [[exercise selection|push up]], [[exercise selection|dip]]
 	- joint action: shoulder horizontal adduction (transverse) = bring arm across chest; shoulder flexion (sagittal) = raise arm forward; shoulder adduction (frontal) = bring arm toward side.
 	- ![[chest.gif|400]]
 
 - tricep
-	- [[bodyweight exercises#dip|dip]], [[bodyweight exercises#tricep extensions|tricep extensions]]
+	- [[exercise selection|dip]], [[exercise selection|tricep extensions]]
 	- joint action: elbow extension (sagittal) = straighten elbow. long head also does shoulder extension (sagittal).
 	- ![[tricep.gif|400]]
 
 - front delt
-	- [[bodyweight exercises#push up|push up]], [[bodyweight exercises#dip|dip]]
+	- [[exercise selection|push up]], [[exercise selection|dip]]
 	- joint action: shoulder flexion (sagittal) = raise arm forward; horizontal adduction (transverse); internal rotation (transverse).
 	- ![[front-delt.gif|400]]
 
 - side delt
-	- [[isometric exercises#isometric lateral raises|isometric lateral raises]]
+	- [[isometrics|isometric lateral raises]]
 	- joint action: shoulder abduction (frontal) = raise arm out to the side.
 	- ![[side-delt.gif|400]]
 
 - quads
-	- [[isometric exercises#leg extension|leg extension]]
+	- [[isometrics|leg extension]]
 	- joint action: leg extension (sagittal) = straighten leg. rectus femoris also does hip flexion (sagittal).
 	- ![[quads.gif|400]]
 
 - adductors
-	- [[isometric exercises#adduction|adduction]]
+	- [[isometrics|adduction]]
 	- joint action: hip adduction (frontal) = move leg toward midline; some fibers also help hip flexion/extension and external rotation.
 	- ![[adductors.gif|400]]
 
 ## pulling
 
 - lats
-	- [[bodyweight exercises#pull up|pull up]]
+	- [[exercise selection|pull up]]
 	- joint action: shoulder extension (sagittal) = pull arm down/back; shoulder adduction (frontal) = bring arm toward side; internal rotation (transverse).
 	- ![[lats.gif|400]]
 
 - rhomboids
-	- [[bodyweight exercises#inverted rows|inverted rows]]
+	- [[exercise selection|inverted rows]]
 	- joint action: scapular retraction = squeeze shoulder blades toward spine; also downward rotation and elevation of scapula.
 	- ![[rhomboids.gif|400]]
 
 - bicep
-	- [[bodyweight exercises#pull up|pull up]]
+	- [[exercise selection|pull up]]
 	- joint action: elbow flexion (sagittal) = bend elbow; forearm supination (transverse) = turn palm up; long head also helps shoulder flexion (sagittal).
 	- ![[bicep.gif|400]]
 
 - rear delt
-	- [[bodyweight exercises#inverted rows|inverted rows]]
+	- [[exercise selection|inverted rows]]
 	- joint action: shoulder extension (sagittal); horizontal abduction (transverse) = arm out/back at shoulder height; external rotation (transverse).
 	- ![[rear-delt.gif|400]]
 
 - forearm
-	- [[bodyweight exercises#pull up|pull up]]
+	- [[exercise selection|pull up]]
 	- joint action: wrist/finger flexion (sagittal) = grip the bar; pronation/supination (transverse); brachioradialis helps elbow flexion (sagittal).
 	- ![[forearm.gif|400]]
 
 - hamstrings
-	- [[isometric exercises#leg flexion|leg flexion]]
+	- [[isometrics|leg flexion]]
 	- joint action: leg flexion (sagittal) = bend leg; hip extension (sagittal) = move thigh back.
 	- ![[hamstrings.gif|400]]
 
 - glutes/abductors
-	- [[isometric exercises#abduction|abduction]]
+	- [[isometrics|abduction]]
 	- joint action: glute max does hip extension (sagittal) and external rotation (transverse). glute med/min do hip abduction (frontal) = move leg away from midline.
 	- ![[glutes-abductors.gif|400]]
 
