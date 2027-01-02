@@ -32,7 +32,7 @@ you rest from 2 minute to 6 minutes between each set, depending on the difficult
 
 breathing must be normalized, calm, quiet. heart rate doesnt need to be fully calm. its okay that its higher than calm heart rate, as long as its not aggressively pumping. in general you're probably going to have elevated heart rate throughout your workout session, it is completely okay. however do note that longer rest is always better than shorter rest. its much better to rest for a little too long than not rest enough, so keep that in mind.
 
-most of the time 3 minutes is enough for the average set. i could rest for more than 3 minutes only in 2 cases: if i performed a set of really heavy compound exercise like weighted pistol squat; if i perormed a set with very high reps like 50 pull ups. in that case i would usually take 5 minutes of rest. for some light isolation work i could take 2 minutes. but for the most part i only rest about 3 minutes.
+most of the time 3 minutes is enough for the average set. i could rest for more than 3 minutes only in 2 cases: if i performed a set of really heavy compound exercise like weighted pistol squat; if i performed a set with very high reps like 50 pull ups. in that case i would usually take 5 minutes of rest. for some light isolation work i could take 2 minutes. but for the most part i only rest about 3 minutes.
 
 # volume
 
@@ -45,7 +45,7 @@ volume describes the amount of work you do. your reps and sets are volume. more 
 
 reps really do not matter that much. you only need to know a few things about reps. most importantly, the last ~5 reps are considered to be the most stimulating / useful. so in theory 5 reps to failure is already enough to maximize hypertrophy. but frankly, many studies have shown that it does not matter how many reps you do. you get the same hypertrophy stimulus at 6, 12, 20, 30, 40, 50 reps. actually, even if you only do 2-4 reps it is still sufficient for producing decent stimulus.
 
-now if we are being realistic the lower rep range is going to be the most optimal. mainly because low rep ranges take you to failure quicker, accumulate less fatigue, trigger high threshold motor units more quickly, build more strength. you should always prefer lower rep ranges over high rep ranges. studies have shown that despite 50 reps and 6 reps having comparable hypertrophy. however, one study had participants do ~50 reps had ~50% less strength gains compared to another study where participants did 6 reps.
+now if we are being realistic the lower rep range is going to be the most optimal. mainly because low rep ranges take you to failure quicker, accumulate less fatigue, trigger high threshold motor units more quickly, build more strength. you should always prefer lower rep ranges over high rep ranges. studies have shown that despite 50 reps and 6 reps having comparable hypertrophy measurements, 6 reps build a lot more strength. one study had participants do ~50 reps had ~50% less strength gains compared to another study where participants did 6 reps.
 
 so you can get hypertrophy at any rep range, but strength gains are different. here is a graph, assuming 6 rep = 100% strength gain
 

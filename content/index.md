@@ -6,7 +6,7 @@ aliases:
 
 # workout
 
-essential knowledge for home workout / no equipment workout. all notes must be read in the following order. every note requires knowledge from the previous note to understand it. this is mostly about training calisthenics, meaning training with your own body weight. the goal is to build a strong, healthy and good looking phisique.
+essential knowledge for home workout / no equipment workout. all notes must be read in the following order. every note requires knowledge from the previous note to understand it. this is mostly about training calisthenics, meaning training with your own body weight. the goal is to build a strong, healthy and good looking physique.
 
 ## growth stimulus
 
