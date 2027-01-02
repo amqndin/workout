@@ -93,8 +93,8 @@ plot_profile(
     "chest press · resistance profile",
     "forearm vertical · gravity line passes through elbow",
     [
-        (BLUE, chest_shoulder, "shoulder torque — chest + front delt"),
-        (ORANGE, chest_elbow, "elbow torque — tricep = 0"),
+        (BLUE, chest_shoulder, "shoulder torque · chest + front delt"),
+        (ORANGE, chest_elbow, "elbow torque · tricep = 0"),
     ],
     "peak at bottom · drops to 0 at lockout",
     "bottom · lengthened",
@@ -110,7 +110,7 @@ plot_profile(
     "upper arm locked · only elbow moves",
     [
         (BLUE, skull_shoulder, "shoulder torque = 0 (locked)"),
-        (ORANGE, skull_elbow, "elbow torque — tricep"),
+        (ORANGE, skull_elbow, "elbow torque · tricep"),
     ],
     "0 when forearm vertical · peak near horizontal",
     "lowered · lengthened",
@@ -138,8 +138,8 @@ plot_profile(
     "dumbbell press · resistance profile",
     "shoulder and elbow both bend · both joints loaded",
     [
-        (BLUE, press_shoulder, "shoulder torque — chest + front delt"),
-        (ORANGE, press_elbow, "elbow torque — tricep"),
+        (BLUE, press_shoulder, "shoulder torque · chest + front delt"),
+        (ORANGE, press_elbow, "elbow torque · tricep"),
     ],
     "both stay above 0 through the press",
     "bottom · lengthened",

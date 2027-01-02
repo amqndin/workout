@@ -361,7 +361,7 @@ frames = []
 for t in [0, 0.25, 0.5, 0.75, 1, 0.75, 0.5, 0.25]:
     img, d = base(
         "rhomboids",
-        "scapular retraction — squeeze shoulder blades together",
+        "scapular retraction · squeeze shoulder blades together",
         "back view · scapula moves toward spine",
     )
     back_figure(d, t)

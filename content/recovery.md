@@ -24,13 +24,13 @@ carb cycling means timing your carbs around your workouts instead of eating the 
 - on rest days: eat fewer carbs, since you are not training hard
 
 - **before your workout:**
-	- 2-3 hours before: slow carbs (oats, rice, potatoes, pasta) — steady fuel
-	- 30 minutes before: fast carbs (fruit, white bread, honey, sports drink) — quick energy
+	- 2-3 hours before: slow carbs (oats, rice, potatoes, pasta) for steady fuel
+	- 30 minutes before: fast carbs (fruit, white bread, honey, sports drink) for quick energy
 
 - **after your workout:**
-	- within 1-2 hours after: slow carbs (rice, potatoes, oats, pasta) + protein — replenish and recover
+	- within 1-2 hours after: slow carbs (rice, potatoes, oats, pasta) + protein to replenish and recover
 
-most of your daily carbs should go into the window around your workout — before and after. before gives you fuel to train hard. after helps replenish what you used and supports recovery. get your carb timings right and everything else becomes easier. its so much easier to push to failure when you are carbed up, you're also going to enjoy working out more.
+most of your daily carbs should go into the window around your workout: before and after. before gives you fuel to train hard. after helps replenish what you used and supports recovery. get your carb timings right and everything else becomes easier. its so much easier to push to failure when you are carbed up, you're also going to enjoy working out more.
 
 ## calories
 
