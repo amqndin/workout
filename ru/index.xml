@@ -6,65 +6,65 @@
       <description>Последние 10 заметок on тренировки</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
-    <title>Упражнения</title>
-    <link>https://amqndin.github.io/workout/ru/exercise-selection</link>
-    <guid>https://amqndin.github.io/workout/ru/exercise-selection</guid>
-    <description><![CDATA[ упражнения теперь я расскажу, какие упражнения использовать для определённых мышц и как прогрессивно перегружать эти упражнения, чтобы оставаться в низких диапазонах повторений. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:13:45 GMT</pubDate>
-  </item><item>
-    <title>Восстановление</title>
-    <link>https://amqndin.github.io/workout/ru/recovery</link>
-    <guid>https://amqndin.github.io/workout/ru/recovery</guid>
-    <description><![CDATA[ восстановление — это то, что вы делаете вне тренировок. сон, питание и всё остальное между тренировками. интенсивность усилия — вот что движет ростом. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:12:59 GMT</pubDate>
-  </item><item>
-    <title>Популярные сплиты</title>
-    <link>https://amqndin.github.io/workout/ru/splits</link>
-    <guid>https://amqndin.github.io/workout/ru/splits</guid>
-    <description><![CDATA[ популярные сплиты как уже говорилось ранее, любая тренировочная программа называется сплитом. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:12:59 GMT</pubDate>
-  </item><item>
-    <title>Объём и интенсивность</title>
-    <link>https://amqndin.github.io/workout/ru/volume-and-intensity</link>
-    <guid>https://amqndin.github.io/workout/ru/volume-and-intensity</guid>
-    <description><![CDATA[ чтобы максимизировать стимул гипертрофии, недостаточно просто делать движение с тяжёлым весом и высоким усилием. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:12:59 GMT</pubDate>
-  </item><item>
     <title>Наука об упражнениях</title>
     <link>https://amqndin.github.io/workout/ru/exercise-science</link>
     <guid>https://amqndin.github.io/workout/ru/exercise-science</guid>
     <description><![CDATA[ наука об упражнениях вместо того чтобы пытаться объяснить правильную технику каждого отдельного упражнения, я хочу объяснить базовые принципы, применимые ко всем упражнениям. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:12:59 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
   </item><item>
-    <title>Как составить сплит</title>
-    <link>https://amqndin.github.io/workout/ru/programming</link>
-    <guid>https://amqndin.github.io/workout/ru/programming</guid>
-    <description><![CDATA[ как составить сплит любая тренировочная программа в этом сообществе называется «сплитом». ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:12:59 GMT</pubDate>
-  </item><item>
-    <title>Изометрия</title>
-    <link>https://amqndin.github.io/workout/ru/isometrics</link>
-    <guid>https://amqndin.github.io/workout/ru/isometrics</guid>
-    <description><![CDATA[ изометрия обычное упражнение, в котором вы перемещаете нагрузку, сокращая мышцу, называется изотоническим. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:11:34 GMT</pubDate>
-  </item><item>
-    <title>Анатомия мышц</title>
-    <link>https://amqndin.github.io/workout/ru/muscle-anatomy</link>
-    <guid>https://amqndin.github.io/workout/ru/muscle-anatomy</guid>
-    <description><![CDATA[ анатомия терминология движения в суставах называют по тому, как движется часть тела. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:11:34 GMT</pubDate>
+    <title>Упражнения</title>
+    <link>https://amqndin.github.io/workout/ru/exercise-selection</link>
+    <guid>https://amqndin.github.io/workout/ru/exercise-selection</guid>
+    <description><![CDATA[ упражнения теперь я расскажу, какие упражнения использовать для определённых мышц и как прогрессивно перегружать эти упражнения, чтобы оставаться в низких диапазонах повторений. ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
   </item><item>
     <title>Гипертрофия</title>
     <link>https://amqndin.github.io/workout/ru/hypertrophy</link>
     <guid>https://amqndin.github.io/workout/ru/hypertrophy</guid>
-    <description><![CDATA[ гипертрофия гипертрофия — это рост мышц. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:11:34 GMT</pubDate>
+    <description><![CDATA[ гипертрофия гипертрофией называют рост мышц. ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
   </item><item>
     <title>тренировки</title>
     <link>https://amqndin.github.io/workout/ru/</link>
     <guid>https://amqndin.github.io/workout/ru/</guid>
     <description><![CDATA[ тренировки базовые знания для домашних тренировок / тренировок без оборудования. все заметки нужно читать в следующем порядке. ]]></description>
-    <pubDate>Sat, 02 Jan 2027 10:11:34 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
+  </item><item>
+    <title>Изометрия</title>
+    <link>https://amqndin.github.io/workout/ru/isometrics</link>
+    <guid>https://amqndin.github.io/workout/ru/isometrics</guid>
+    <description><![CDATA[ изометрия обычное упражнение, в котором вы перемещаете нагрузку, сокращая мышцу, называется изотоническим. ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
+  </item><item>
+    <title>Анатомия мышц</title>
+    <link>https://amqndin.github.io/workout/ru/muscle-anatomy</link>
+    <guid>https://amqndin.github.io/workout/ru/muscle-anatomy</guid>
+    <description><![CDATA[ анатомия терминология движения в суставах называют по тому, как движется часть тела. ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
+  </item><item>
+    <title>Как составить сплит</title>
+    <link>https://amqndin.github.io/workout/ru/programming</link>
+    <guid>https://amqndin.github.io/workout/ru/programming</guid>
+    <description><![CDATA[ как составить сплит любая тренировочная программа в этом сообществе называется «сплитом». ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
+  </item><item>
+    <title>Восстановление</title>
+    <link>https://amqndin.github.io/workout/ru/recovery</link>
+    <guid>https://amqndin.github.io/workout/ru/recovery</guid>
+    <description><![CDATA[ восстановление включает всё, что вы делаете вне тренировок: сон, питание и всё остальное между тренировками. ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
+  </item><item>
+    <title>Популярные сплиты</title>
+    <link>https://amqndin.github.io/workout/ru/splits</link>
+    <guid>https://amqndin.github.io/workout/ru/splits</guid>
+    <description><![CDATA[ популярные сплиты как уже говорилось ранее, любая тренировочная программа называется сплитом. ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
+  </item><item>
+    <title>Объём и интенсивность</title>
+    <link>https://amqndin.github.io/workout/ru/volume-and-intensity</link>
+    <guid>https://amqndin.github.io/workout/ru/volume-and-intensity</guid>
+    <description><![CDATA[ чтобы максимизировать стимул гипертрофии, недостаточно просто делать движение с тяжёлым весом и высоким усилием. ]]></description>
+    <pubDate>Sat, 02 Jan 2027 10:23:56 GMT</pubDate>
   </item>
     </channel>
   </rss>

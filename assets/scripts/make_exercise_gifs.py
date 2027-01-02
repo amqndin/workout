@@ -385,7 +385,7 @@ def draw_leg(
 
 def ex_pushup(t):
     u = ping(t)
-    img, d = base("push-up", "body in one line — loads shoulder and elbow")
+    img, d = base("push-up", "body in one line · loads shoulder and elbow")
     ankle = (205, 410)
     toe = (228, 418)
     hand = (380, 418)
@@ -420,7 +420,7 @@ def ex_pushup_beginner(t):
     img, d = base("beginner push-ups", "incline (hands elevated)  ·  knee push-up")
     dashed(d, (346, 92), (346, GROUND_Y), fill=BORDER, w=2)
 
-    # left: incline push-up on a low bench — shoulders travel past the hands
+    # left: incline push-up on a low bench · shoulders travel past the hands
     rrect(d, (135, 356, 255, GROUND_Y), 4, LIGHT, BORDER, 2)
     line(d, (129, 356), (261, 356), fill=GRAY, w=6)
     ankle_l = (35, 408)
@@ -445,10 +445,10 @@ def ex_pushup_beginner(t):
         chest_end=0.42 + 0.06 * u,
         joints=True,
     )
-    tag(d, (170, 102), "incline — hands elevated")
+    tag(d, (170, 102), "incline · hands elevated")
     text(d, (170, 443), "bench / wall / anything solid", F_SMALL, MUTED)
 
-    # right: knee push-up — knees on floor, shin and foot behind
+    # right: knee push-up · knees on floor, shin and foot behind
     knee_base = (400, 416)
     theta_r = math.radians(49.5 - 20.5 * u)
     sh_r = add(
@@ -1638,7 +1638,7 @@ def ex_nordic_isometric_unilateral(t):
 def ex_adductor_isometric(t):
     p = pulse(t)
     img, d = base(
-        "adductor isometric — dip bars",
+        "adductor isometric · dip bars",
         "sit in front of the bars · hug legs around bars · squeeze in",
     )
     cx = 340
@@ -1694,7 +1694,7 @@ def ex_adductor_isometric(t):
 def ex_adductor_pillow(t):
     p = pulse(t)
     img, d = base(
-        "adductor isometric — pillow",
+        "adductor isometric · pillow",
         "simpler alternative · squeeze a pillow between the legs",
     )
     cx = 340
